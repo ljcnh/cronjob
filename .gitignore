@@ -1,0 +1,51 @@
+# 二进制文件
+/bin/
+/dist/
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 测试文件
+coverage.out
+coverage.html
+*.test
+
+# 配置文件
+.env
+.env.local
+config.local.yaml
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 文件
+.DS_Store
+Thumbs.db
+
+# 依赖文件
+vendor/
+
+# 构建缓存
+.cache/
+
+# Docker 相关
+*.tar
+
+# 数据文件
+*.db
+*.sqlite
+data/
+
+# 证书文件
+*.pem
+*.key
+*.crt

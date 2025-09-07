@@ -1,0 +1,55 @@
+# API 配置示例
+api:
+  port: "8080"                    # API服务端口
+  mode: "debug"                   # 运行模式: debug, release, test
+
+# 环境配置
+env: "development"                # 环境: development, production
+
+# 模块控制
+modules:
+  api_enabled: true               # 启用API模块
+  scheduler_enabled: true         # 启用调度器模块
+  executor_enabled: true          # 启用执行器模块
+  config_enabled: true            # 启用配置管理模块
+
+# 数据库配置
+mysql:
+  host: "localhost"
+  port: "3306"
+  user: "root"
+  dbname: "cronjob"
+
+# RocketMQ配置
+rocketmq:
+  nameserver:                     # NameServer地址列表
+    - "localhost:9876"
+  namespace: ""                   # 命名空间
+  instance_name: "cronjob_instance" # 实例名称
+  topic: "cronjob-tasks"          # 主题名称
+  retry_count: 3                  # 连接重试次数
+  timeout: 30                     # 超时时间(秒)
+  
+  # 生产者配置
+  producer:
+    group_name: "cronjob_producer"     # 生产者组名
+    send_msg_timeout: "3s"             # 发送消息超时时间
+    compress_msg_body: false           # 是否压缩消息体
+    max_message_size: 4194304          # 最大消息大小(4MB)
+    retry_times_when_send_failed: 2    # 同步发送失败重试次数
+    retry_times_when_send_async_failed: 2 # 异步发送失败重试次数
+  
+  # 消费者配置
+  consumer:
+    group_name: "cronjob_consumer"     # 消费者组名
+    message_model: "CLUSTERING"        # 消息模式: CLUSTERING, BROADCASTING
+    consume_from_where: "CONSUME_FROM_LAST_OFFSET" # 消费起点
+    consume_message_batch_max_size: 1  # 批量消费最大消息数
+    consume_timeout: "15s"             # 消费超时时间
+    max_reconsume_times: 16            # 最大重新消费次数
+    suspend_time: "1s"                 # 暂停时间
+    tags:                              # 订阅标签
+      - "*"                            # 订阅所有标签
+
+# 日志配置  
+log_level: "debug"               # 日志级别: debug, info, warn, error
