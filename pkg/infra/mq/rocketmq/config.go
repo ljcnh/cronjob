@@ -1,8 +1,9 @@
 package rocketmq
 
 import (
-	"cronjob/internal/pkg/err"
 	"time"
+
+	err "github.com/ljcnh/cronjob/pkg/infra/error"
 )
 
 // Config RocketMQ配置结构体

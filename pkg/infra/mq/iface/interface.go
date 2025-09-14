@@ -2,7 +2,8 @@ package iface
 
 import (
 	"context"
-	"cronjob/internal/pkg/message"
+
+	"github.com/ljcnh/cronjob/internal/pkg/message"
 )
 
 // IClient MQ接口

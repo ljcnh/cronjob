@@ -1,4 +1,4 @@
-module cronjob
+module github.com/ljcnh/cronjob
 
 go 1.24.4
 

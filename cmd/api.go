@@ -1,6 +1,7 @@
 package cmd
 
 import (
+	"github.com/ljcnh/cronjob/internal/api"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 )
@@ -10,11 +11,12 @@ func init() {
 }
 
 var cronjobCmd = &cobra.Command{
-	Use:   "cronjob",
-	Short: "run a cronjob",
+	Use:   "api",
+	Short: "run a cronjob api server",
 	PreRunE: func(cmd *cobra.Command, args []string) error {
 		return viper.BindPFlags(cmd.LocalFlags())
 	},
 	Run: func(cmd *cobra.Command, args []string) {
+		api.InitServerAndStart(cfgFile)
 	},
 }

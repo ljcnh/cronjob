@@ -7,15 +7,15 @@ api:
 env: "development"                # 环境: development, production
 
 # 模块控制
-modules:
-  api_enabled: true               # 启用API模块
-  scheduler_enabled: true         # 启用调度器模块
-  executor_enabled: true          # 启用执行器模块
-  config_enabled: true            # 启用配置管理模块
+# modules:
+#   api_enabled: true               # 启用API模块
+#   scheduler_enabled: true         # 启用调度器模块
+#   executor_enabled: true          # 启用执行器模块
+#   config_enabled: true            # 启用配置管理模块
 
 # 数据库配置
 mysql:
-  host: "localhost"
+  host: "112.125.93.166"
   port: "3306"
   user: "root"
   dbname: "cronjob"

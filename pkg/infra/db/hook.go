@@ -1,7 +1,7 @@
 package db
 
 import (
-	"cronjob/internal/pkg/consts"
+	"github.com/ljcnh/cronjob/internal/pkg/consts"
 
 	"gorm.io/gorm"
 )

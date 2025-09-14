@@ -2,7 +2,8 @@ package repo
 
 import (
 	"context"
-	"cronjob/internal/pkg/model"
+
+	"github.com/ljcnh/cronjob/internal/pkg/model"
 
 	"gorm.io/gorm"
 )

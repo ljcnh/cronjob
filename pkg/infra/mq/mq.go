@@ -1,9 +1,9 @@
 package mq
 
 import (
-	"cronjob/internal/pkg/err"
-	"cronjob/pkg/infra/mq/iface"
-	"cronjob/pkg/infra/mq/rocketmq"
+	err "github.com/ljcnh/cronjob/pkg/infra/error"
+	"github.com/ljcnh/cronjob/pkg/infra/mq/iface"
+	"github.com/ljcnh/cronjob/pkg/infra/mq/rocketmq"
 
 	"github.com/spf13/viper"
 )

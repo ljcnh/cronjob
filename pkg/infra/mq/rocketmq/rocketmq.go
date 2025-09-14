@@ -7,9 +7,9 @@ import (
 	"log"
 	"time"
 
-	"cronjob/internal/pkg/err"
-	"cronjob/internal/pkg/message"
-	"cronjob/pkg/infra/mq/iface"
+	"github.com/ljcnh/cronjob/internal/pkg/message"
+	err "github.com/ljcnh/cronjob/pkg/infra/error"
+	"github.com/ljcnh/cronjob/pkg/infra/mq/iface"
 
 	rocketmq "github.com/apache/rocketmq-client-go/core"
 )

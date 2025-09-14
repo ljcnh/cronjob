@@ -27,6 +27,8 @@ type JobConfig struct {
 	RetryInterval uint  `gorm:"column:retry_interval;type:int unsigned;not null;default:60;comment:重试间隔(秒)" json:"retry_interval"`
 	Priority      uint8 `gorm:"column:priority;type:tinyint unsigned;not null;default:5;index:idx_priority;comment:任务优先级: 1-最高, 5-普通, 10-最低" json:"priority"`
 
+	DeletedAt gorm.DeletedAt `gorm:"column:deleted_at;index:idx_deleted_at;comment:删除时间" json:"deleted_at"`
+
 	Version uint            `gorm:"column:version;type:int unsigned;not null;default:1;comment:配置版本号，用于热更新" json:"version"`
 	Tags    json.RawMessage `gorm:"column:tags;type:json;comment:任务标签，用于分组和筛选" json:"tags"`
 }

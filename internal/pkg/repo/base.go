@@ -2,10 +2,11 @@ package repo
 
 import (
 	"context"
-	"cronjob/internal/pkg/consts"
 	"errors"
 	"fmt"
 	"reflect"
+
+	"github.com/ljcnh/cronjob/internal/pkg/consts"
 
 	cUtils "github.com/ljcnh/common/utils"
 	"gorm.io/gorm"
